@@ -1,0 +1,7 @@
+data/
+runtime/
+*.zip
+*.tar.gz
+*.log
+__pycache__/
+.venv/
