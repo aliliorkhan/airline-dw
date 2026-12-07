@@ -1,0 +1,20 @@
+
+USE airline;
+
+CREATE EXTERNAL TABLE IF NOT EXISTS carriers (
+    code STRING,
+    description STRING
+)
+ROW FORMAT DELIMITED
+FIELDS TERMINATED BY '\t'
+STORED AS TEXTFILE
+LOCATION '/data/airline/lookup/carriers';
+
+CREATE EXTERNAL TABLE IF NOT EXISTS airports (
+    code STRING,
+    description STRING
+)
+ROW FORMAT DELIMITED
+FIELDS TERMINATED BY '\t'
+STORED AS TEXTFILE
+LOCATION '/data/airline/lookup/airports';
