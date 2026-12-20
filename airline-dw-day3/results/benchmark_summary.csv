@@ -1,0 +1,16 @@
+engine,table,query,run1,run2,run3,median_seconds,scope
+duckdb_arrow,airline.flights_csv,B1,0.182127,0.340578,0.439117,0.340578,sample_2019_07
+duckdb_arrow,airline.flights_csv,B2,0.228894,0.540577,0.518766,0.518766,sample_2019_07
+duckdb_arrow,airline.flights_csv,B3,0.414124,0.48801,0.593811,0.48801,sample_2019_07
+duckdb_arrow,airline.flights_csv,B4,0.524062,0.546709,0.819393,0.546709,sample_2019_07
+duckdb_arrow,airline.flights_csv,B5,0.491434,0.437283,0.553044,0.491434,sample_2019_07
+duckdb_arrow,airline.flights_orc,B1,0.009059,0.018652,0.022652,0.018652,sample_2019_07
+duckdb_arrow,airline.flights_orc,B2,0.025559,0.046349,0.068916,0.046349,sample_2019_07
+duckdb_arrow,airline.flights_orc,B3,0.078859,0.066518,0.076653,0.076653,sample_2019_07
+duckdb_arrow,airline.flights_orc,B4,0.10081,0.103528,0.110196,0.103528,sample_2019_07
+duckdb_arrow,airline.flights_orc,B5,0.099998,0.090652,0.146164,0.099998,sample_2019_07
+duckdb_arrow,airline.flights_parquet,B1,0.008153,0.008335,0.014012,0.008335,sample_2019_07
+duckdb_arrow,airline.flights_parquet,B2,0.029922,0.047107,0.065671,0.047107,sample_2019_07
+duckdb_arrow,airline.flights_parquet,B3,0.05094,0.054266,0.053259,0.053259,sample_2019_07
+duckdb_arrow,airline.flights_parquet,B4,0.046923,0.061405,0.054583,0.054583,sample_2019_07
+duckdb_arrow,airline.flights_parquet,B5,0.099449,0.080163,0.093997,0.093997,sample_2019_07

@@ -1,0 +1,98 @@
+origin,name,departures,avg_dep_delay_min,late_dep_pct
+EWR,"Newark, NJ: Newark Liberty International",10869,27.0,28.5
+FLL,"Fort Lauderdale, FL: Fort Lauderdale-Hollywood International",7667,22.7,29.7
+MCO,"Orlando, FL: Orlando International",12078,22.6,29.4
+JFK,"New York, NY: John F. Kennedy International",10671,22.2,24.8
+ORD,"Chicago, IL: Chicago O'Hare International",29285,21.4,27.7
+LGA,"New York, NY: LaGuardia",13843,20.4,24.2
+PBI,"West Palm Beach/Palm Beach, FL: Palm Beach International",1718,19.8,19.9
+ALB,"Albany, NY: Albany International",1146,19.7,22.4
+SJU,"San Juan, PR: Luis Munoz Marin International",2572,19.6,24.4
+DEN,"Denver, CO: Denver International",23398,19.0,27.6
+PWM,"Portland, ME: Portland International Jetport",1230,18.8,20.2
+MYR,"Myrtle Beach, SC: Myrtle Beach International",1478,18.7,22.9
+ROC,"Rochester, NY: Frederick Douglass Grtr Rochester International",1237,18.2,20.0
+ORF,"Norfolk, VA: Norfolk International",2108,18.2,22.5
+BWI,"Baltimore, MD: Baltimore/Washington International Thurgood Marshall",9157,18.1,26.1
+TPA,"Tampa, FL: Tampa International",6134,17.8,24.0
+PHL,"Philadelphia, PA: Philadelphia International",10233,17.7,24.2
+GSP,"Greer, SC: Greenville-Spartanburg International",1426,17.3,21.1
+DTW,"Detroit, MI: Detroit Metro Wayne County",14274,17.2,20.6
+MIA,"Miami, FL: Miami International",7230,17.1,25.6
+DCA,"Washington, DC: Ronald Reagan Washington National",11164,17.0,21.8
+IAD,"Washington, DC: Washington Dulles International",6092,17.0,20.6
+BOS,"Boston, MA: Logan International",12552,17.0,22.4
+MDW,"Chicago, IL: Chicago Midway International",7270,16.7,28.5
+RDU,"Raleigh/Durham, NC: Raleigh-Durham International",5518,16.2,21.4
+CHS,"Charleston, SC: Charleston AFB/International",2339,15.8,21.8
+JAX,"Jacksonville, FL: Jacksonville International",2972,15.6,21.7
+BUF,"Buffalo, NY: Buffalo Niagara International",2136,15.4,19.9
+IAH,"Houston, TX: George Bush Intercontinental/Houston",15145,15.4,22.6
+MSY,"New Orleans, LA: Louis Armstrong New Orleans International",4601,15.3,23.1
+CLE,"Cleveland, OH: Cleveland-Hopkins International",4292,15.0,18.7
+ATL,"Atlanta, GA: Hartsfield-Jackson Atlanta International",34978,14.9,22.4
+SAV,"Savannah, GA: Savannah/Hilton Head International",1680,14.8,18.1
+BNA,"Nashville, TN: Nashville International",7137,14.4,22.6
+STL,"St. Louis, MO: St Louis Lambert International",5822,14.2,24.1
+RSW,"Fort Myers, FL: Southwest Florida International",1803,14.1,20.2
+MSN,"Madison, WI: Dane County Regional-Truax Field",1187,14.0,19.4
+RIC,"Richmond, VA: Richmond International",2088,14.0,20.3
+GRR,"Grand Rapids, MI: Gerald R. Ford International",1606,14.0,17.7
+CVG,"Cincinnati, OH: Cincinnati/Northern Kentucky International",4137,13.9,19.4
+CLT,"Charlotte, NC: Charlotte Douglas International",19484,13.7,22.3
+BDL,"Hartford, CT: Bradley International",2293,13.5,19.5
+HOU,"Houston, TX: William P Hobby",5239,13.3,26.7
+DFW,"Dallas/Fort Worth, TX: Dallas/Fort Worth International",26548,13.0,22.2
+BHM,"Birmingham, AL: Birmingham-Shuttlesworth International",1760,12.9,19.1
+MSP,"Minneapolis, MN: Minneapolis-St Paul International",14867,12.6,16.9
+TYS,"Knoxville, TN: McGhee Tyson",1580,12.5,19.0
+SDF,"Louisville, KY: Louisville Muhammad Ali International",2100,12.5,19.0
+PVD,"Providence, RI: Rhode Island Tf Green International",1551,12.4,18.8
+AUS,"Austin, TX: Austin - Bergstrom International",5954,12.1,18.5
+SYR,"Syracuse, NY: Syracuse Hancock International",1149,12.0,16.8
+DAY,"Dayton, OH: James M Cox/Dayton International",1207,12.0,18.4
+IND,"Indianapolis, IN: Indianapolis International",4167,11.9,17.2
+GSO,"Greensboro/High Point, NC: Piedmont Triad International",1208,11.9,17.7
+OKC,"Oklahoma City, OK: Okc Will Rogers International",2093,11.9,16.1
+MEM,"Memphis, TN: Memphis International",2275,11.6,18.1
+PIT,"Pittsburgh, PA: Pittsburgh International",4263,11.5,16.8
+CMH,"Columbus, OH: John Glenn Columbus International",4047,11.5,18.1
+LAX,"Los Angeles, CA: Los Angeles International",19589,11.5,19.6
+DAL,"Dallas, TX: Dallas Love Field",6191,11.3,23.2
+XNA,"Fayetteville, AR: Northwest Arkansas National",1157,11.1,17.7
+LAS,"Las Vegas, NV: Harry Reid International",13999,10.7,20.2
+LIT,"Little Rock, AR: Bill and Hillary Clinton Nat Adams Field",1291,10.6,15.6
+PHX,"Phoenix, AZ: Phoenix Sky Harbor International",14220,10.6,19.7
+SFO,"San Francisco, CA: San Francisco International",15321,10.6,20.1
+PNS,"Pensacola, FL: Pensacola International",1204,10.2,19.2
+ABQ,"Albuquerque, NM: Albuquerque International Sunport",2079,10.0,16.0
+SAT,"San Antonio, TX: San Antonio International",3547,9.7,16.4
+VPS,"Valparaiso, FL: Eglin AFB Destin Fort Walton Beach",1056,9.5,18.1
+TUL,"Tulsa, OK: Tulsa International",1504,9.4,15.4
+MCI,"Kansas City, MO: Kansas City International",4727,9.0,15.5
+ELP,"El Paso, TX: El Paso International",1435,9.0,15.9
+MKE,"Milwaukee, WI: General Mitchell International",2618,8.9,15.8
+OMA,"Omaha, NE: Eppley Airfield",2236,8.9,14.9
+SEA,"Seattle, WA: Seattle/Tacoma International",13735,8.8,17.8
+FAT,"Fresno, CA: Fresno Yosemite International",1077,8.8,15.9
+SLC,"Salt Lake City, UT: Salt Lake City International",10094,8.6,14.4
+DSM,"Des Moines, IA: Des Moines International",1460,8.6,14.9
+OGG,"Kahului, HI: Kahului Airport",2516,8.1,12.4
+OAK,"Oakland, CA: Oakland International",4678,7.8,17.4
+SAN,"San Diego, CA: San Diego International",8386,7.6,16.4
+TUS,"Tucson, AZ: Tucson International",1400,7.4,12.6
+BUR,"Burbank, CA: Bob Hope",2919,6.9,14.3
+LGB,"Long Beach, CA: Long Beach Airport",1401,6.6,14.6
+SFB,"Sanford, FL: Orlando Sanford International",1148,6.4,16.1
+PDX,"Portland, OR: Portland International",5987,5.8,13.1
+SMF,"Sacramento, CA: Sacramento International",4487,5.7,12.4
+RNO,"Reno, NV: Reno/Tahoe International",1779,5.3,12.4
+BOI,"Boise, ID: Boise Air Terminal",1588,4.9,11.4
+ONT,"Ontario, CA: Ontario International",2036,4.9,13.4
+SJC,"San Jose, CA: Norman Y. Mineta San Jose International",5605,4.8,12.6
+SNA,"Santa Ana, CA: John Wayne Airport-Orange County",3425,4.4,12.5
+GEG,"Spokane, WA: Spokane International",1103,4.3,11.4
+HNL,"Honolulu, HI: Daniel K Inouye International",4747,3.9,10.7
+LIH,"Lihue, HI: Lihue Airport",1289,3.3,8.1
+ANC,"Anchorage, AK: Ted Stevens Anchorage International",2298,2.3,9.7
+KOA,"Kona, HI: Ellison Onizuka Kona International at Keahole",1498,1.3,7.3

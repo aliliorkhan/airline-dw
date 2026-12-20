@@ -1,0 +1,2 @@
+year,month,csv_rows,parquet_rows,orc_rows,status,scope
+2019,7,659029,659029,659029,PASS,sample_2019_07

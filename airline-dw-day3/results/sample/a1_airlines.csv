@@ -1,0 +1,18 @@
+carrier,name,flights,on_time_pct,avg_arr_delay_min
+HA,Hawaiian Airlines Inc.,7323,89.6,1.0
+AS,Alaska Airlines Inc.,24388,84.1,0.1
+WN,Southwest Airlines Co.,117395,81.6,4.2
+DL,Delta Air Lines Inc.,90099,81.5,7.6
+9E,Endeavor Air Inc.,21504,80.7,7.5
+YX,Republic Airline,26795,80.2,7.7
+OO,SkyWest Airlines Inc.,72486,80.0,9.3
+YV,Mesa Airlines Inc.,19434,79.1,9.8
+G4,Allegiant Air,11718,79.0,8.8
+OH,PSA Airlines Inc.,24315,78.8,9.4
+MQ,Envoy Air,28168,77.9,9.3
+AA,American Airlines Inc.,78894,76.5,10.1
+NK,Spirit Air Lines,18367,76.0,10.5
+UA,United Air Lines Inc.,55064,75.0,13.6
+B6,JetBlue Airways,25040,71.6,17.9
+EV,ExpressJet Airlines LLC d/b/a aha!,10576,70.8,22.8
+F9,Frontier Airlines Inc.,12215,67.7,14.9

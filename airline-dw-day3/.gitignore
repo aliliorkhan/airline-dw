@@ -1,0 +1,8 @@
+data/
+runtime/
+*.zip
+*.tar.gz
+*.log
+__pycache__/
+.venv/
+logs/day3_hive/

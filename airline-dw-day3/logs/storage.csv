@@ -1,0 +1,4 @@
+format,bytes,scope
+csv,76242101,sample_2019_07
+parquet,13484728,sample_2019_07
+orc,15442670,sample_2019_07
